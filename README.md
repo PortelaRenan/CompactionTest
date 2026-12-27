@@ -38,7 +38,6 @@ The results of this work were used in the publication listed in the [Publication
 | [`Functions.ipynb`](Functions.ipynb) | Auxiliary functions (notebook version) |
 | [`LICENSE`](LICENSE) | MIT license |
 
-<!-- Add here any data folders, and confirm the description of each file -->
 
 ## 🧠 Method
 
@@ -66,14 +65,14 @@ Add the fitted curves (experimental data vs. Maxwell vs. fractional Zener) here.
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/PortelaRenan/REPO-NAME.git
-cd REPO-NAME
+git clone https://github.com/PortelaRenan/CompactionTest.git
+cd CompactionTest
 ```
 
 **2. Install the dependencies**
 
 ```bash
-pip install numpy scipy pandas matplotlib jupyter
+pip install numpy scipy pandas matplotlib seaborn openpyxl pymoo jupyter nbimporter
 ```
 
 **3. Run the analysis**
@@ -88,7 +87,6 @@ or run the scripts directly:
 python compaction_analysis.py
 ```
 
-<!-- Replace REPO-NAME with the name of this repository, adjust the dependencies (including the PSO library, if any) to the imports of the code, and describe the inputs and outputs -->
 
 ## 🛠️ Technologies
 
@@ -97,7 +95,7 @@ python compaction_analysis.py
 - **pandas**: handling of the test data
 - **Matplotlib**: plots of the results
 - **Jupyter Notebook**: interactive analysis
-- **Particle Swarm Optimization**: identification of the model parameters
+- **pymoo**: Particle Swarm Optimization for the identification of the model parameters
 
 ## 📝 Publication
 
@@ -122,7 +120,7 @@ If you use this code or data, please cite the paper:
 
 ## 🔗 Related projects
 
-- [data-analysis-static-crush](https://github.com/PortelaRenan/data-analysis-static-crush): data analysis of static crush tests of composite hat channels, also from my doctoral research
+- [DataAnalysisStaticCrushTest](https://github.com/PortelaRenan/DataAnalysisStaticCrushTest): data analysis of static crush tests of composite hat channels, also from my doctoral research
 
 ## 📜 License
 
