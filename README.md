@@ -36,6 +36,7 @@ The results of this work were used in the publication listed in the [Publication
 | [`maxwell_problem.py`](maxwell_problem.py) | Definition of the curve fitting problem for the Maxwell model |
 | [`Functions.py`](Functions.py) | Auxiliary functions (script version) |
 | [`Functions.ipynb`](Functions.ipynb) | Auxiliary functions (notebook version) |
+| [`Data/`](Data) | Raw compaction test data: 32 Excel files (time, force and displacement), one per test |
 | [`LICENSE`](LICENSE) | MIT license |
 
 
