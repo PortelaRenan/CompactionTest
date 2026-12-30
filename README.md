@@ -102,19 +102,21 @@ python compaction_analysis.py
 The results of this work were used in:
 
 > **Characterizing and modelling the time-dependent compaction response of an infiltrated binder-stabilized unidirectional non-crimp fabric**
-> *Composites Part A: Applied Science and Manufacturing*, 2026, Article 109643.
+> R. Miranda Portela, B. Schäfer, L. Kärger, A. Rocha de Faria, J. Montesano. *Composites Part A: Applied Science and Manufacturing*, 204 (2026), 109643. DOI: [10.1016/j.compositesa.2026.109643](https://doi.org/10.1016/j.compositesa.2026.109643)
 > 🔗 [ScienceDirect](https://www.sciencedirect.com/science/article/pii/S1359835X26000904)
 
 If you use this code or data, please cite the paper:
 
 ```bibtex
 @article{portela_compaction_2026,
-  author  = {AUTHORS},
+  author  = {Miranda Portela, Renan and Sch{\"a}fer, Bastian and K{\"a}rger, Luise and Rocha de Faria, Alfredo and Montesano, John},
   title   = {Characterizing and modelling the time-dependent compaction response of an infiltrated binder-stabilized unidirectional non-crimp fabric},
   journal = {Composites Part A: Applied Science and Manufacturing},
-  year    = {2026},
+  volume  = {204},
   pages   = {109643},
-  url     = {https://www.sciencedirect.com/science/article/pii/S1359835X26000904}
+  year    = {2026},
+  doi     = {10.1016/j.compositesa.2026.109643},
+  url     = {https://doi.org/10.1016/j.compositesa.2026.109643}
 }
 ```
 
